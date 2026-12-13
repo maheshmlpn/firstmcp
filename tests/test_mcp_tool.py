@@ -17,4 +17,7 @@ def test_load_tickers():
 def test_get_tickers_from_pdf():
     result = get_tickers_from_pdf("data/SampleData.pdf")
     print(f"Extracted tickers from PDF: {'\n'.join(result)}")
-    assert result == ["GOOGL"]
+    assert (
+        result
+        == "We found the following tickers in the PDF which we are trading in: \nGOOGL"
+    )
