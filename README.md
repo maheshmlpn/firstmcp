@@ -12,8 +12,14 @@ Run the tests with:
 uv run pytest
 ```
 
-First simple greeting mcp.. Will add functionality here
+## MCP tools
+
+# Simple greet : 
 
 <img width="1429" height="876" alt="image" src="https://github.com/user-attachments/assets/6560ac7a-0a38-4e9e-8f58-f010dccf899a" />
+
+# With any pdf check whether pdf contains any tickers which we are trading in (any keyword search as per our requirment)
+
+<img width="1579" height="736" alt="image" src="https://github.com/user-attachments/assets/a33f26a8-679f-430b-9191-5dcd0492ed4b" />
 
 
