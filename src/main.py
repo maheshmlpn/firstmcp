@@ -3,8 +3,6 @@ import json
 from fastmcp import FastMCP
 import pymupdf
 
-print(pymupdf.__doc__)
-
 mcp = FastMCP("My MCP Server")
 tickers = []
 
