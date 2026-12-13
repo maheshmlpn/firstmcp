@@ -9,6 +9,7 @@ dependencies = [
     "fastmcp>=4.2.9",
     "pymupdf>=1.28.2",
     "pytest-cov>=7.1.0",
+    "ruff>=0.17.7",
 ]
 
 [dependency-groups]
