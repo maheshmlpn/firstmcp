@@ -7,9 +7,15 @@ requires-python = ">=3.15"
 dependencies = [
     "fastapi[standard]>=0.168.0",
     "fastmcp>=4.2.9",
+    "pymupdf>=1.28.2",
 ]
 
-[tool.uv.workspace]
-members = [
-    "unit-tools",
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
