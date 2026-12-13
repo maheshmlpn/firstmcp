@@ -34,4 +34,4 @@ jobs:
           uvx ruff format --check --diff .
     - name: Test with pytest
       run: |
-        pytest
+        uv run pytest
