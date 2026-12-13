@@ -1,4 +1,4 @@
-## Running the server
+# Running the server
 
 Run the MCP server with:
 
@@ -6,19 +6,19 @@ Run the MCP server with:
 uv run src/main.py
 ```
 
-Run the tests with:
+# Run the tests with:
 
 ```shell
 uv run pytest
 ```
 
-## MCP tools
+# MCP tools
 
-# Simple greet : 
+## Simple greet : 
 
 <img width="1429" height="876" alt="image" src="https://github.com/user-attachments/assets/6560ac7a-0a38-4e9e-8f58-f010dccf899a" />
 
-# With any pdf check whether pdf contains any tickers which we are trading in (any keyword search as per our requirment)
+## With any pdf check whether pdf contains any tickers which we are trading in (any keyword search as per our requirment)
 
 <img width="1579" height="736" alt="image" src="https://github.com/user-attachments/assets/a33f26a8-679f-430b-9191-5dcd0492ed4b" />
 
